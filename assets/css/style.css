@@ -1,0 +1,37 @@
+:root{
+    --bg-red : #ff0000;
+    --bg-blue : ##0088cc;
+    --bg-light : #F9F6EE;
+    --black-doff : #303030;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+form{
+    background-color: var(--bg-light);
+    padding: 10px;
+    border: 0.5px solid var(--black-doff);
+}
+
+h2, h3{
+    font-size: 1.2rem;
+}
+
+.list-ayam p{
+    color: #005f2c;
+}
+
+.btn-pesan{
+    background-color: #005f2c;
+    color: #F9F6EE;
+    margin: 20px;
+    padding: 12px;
+    transition: 1.3s;
+}
+
+.btn-pesan:hover{
+    background-color: #000000;
+}

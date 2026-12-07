@@ -4,6 +4,30 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Belajar Web Basic</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+
+    body{
+        font-family: "Google Sans", sans-serif;
+    }
+
+      .text-red {
+        color: #ff0000;
+      }
+
+      h2 {
+        color: #0088cc;
+      }
+    </style>
+
+    <link rel="stylesheet" href="assets/css/style.css" />
   </head>
   <body>
     <!-- h1 - h6 -->
@@ -29,6 +53,7 @@
 
     <hr />
     <h2>Text Daftar</h2>
+    <h3>Text Daftar H3</h3>
     <p>Ini adalah daftar :</p>
     <ul style="list-style: circle">
       <li>Daftar pertama</li>
@@ -99,7 +124,14 @@
     <form action="/halaman/products.html" style="margin-bottom: 100px">
       <div class="">
         <label for="nama_depan">Kode User</label>
-        <input type="number" name="kode" value="34534543" readonly required id="kode"  />
+        <input
+          type="number"
+          name="kode"
+          value="34534543"
+          readonly
+          required
+          id="kode"
+        />
       </div>
       <div class="">
         <label for="nama_depan">Nama Depan</label>
@@ -111,7 +143,13 @@
       </div>
       <div class="">
         <label for="username">Username</label>
-        <input type="text" placeholder="contoh : asep123" name="username" required id="username" />
+        <input
+          type="text"
+          placeholder="contoh : asep123"
+          name="username"
+          required
+          id="username"
+        />
       </div>
       <div class="">
         <label for="email">Alamat Email</label>
@@ -135,11 +173,23 @@
       <div class="">
         <label for="">Gender</label>
         <div class="">
-          <input type="radio" name="gender" value="Laki Laki" required id="laki-laki" />
+          <input
+            type="radio"
+            name="gender"
+            value="Laki Laki"
+            required
+            id="laki-laki"
+          />
           <label for="laki-laki">Laki-Laki</label>
         </div>
         <div class="">
-          <input type="radio" name="gender" value="Perempuan" required id="perempuan" />
+          <input
+            type="radio"
+            name="gender"
+            value="Perempuan"
+            required
+            id="perempuan"
+          />
           <label for="perempuan">Perempuan</label>
         </div>
       </div>
@@ -154,58 +204,76 @@
       </div>
 
       <div class="">
-        <label for="desc">Deskripsi</label> <br>
+        <label for="desc">Deskripsi</label> <br />
         <textarea name="deskripsi" required id="desc"></textarea>
       </div>
 
       <button type="submit">Kirim Data</button>
     </form>
-    <hr>
+    <hr />
 
-    <div class="" style="margin-bottom: 200px;">
+    <div class="" style="margin-bottom: 200px">
+      <h2 class="text-red">Html Table</h2>
 
-    <h2>Html Table</h2>
-
-    <table style="border-collapse: collapse; width: 640px;" border="1">
+      <table style="border-collapse: collapse; width: 640px" border="1">
         <thead>
-            <th>Nama Depan</th>
-            <th>Nama Belakang</th>
-            <th>Dvisi</th>
+          <th>Nama Depan</th>
+          <th>Nama Belakang</th>
+          <th>Dvisi</th>
         </thead>
         <tbody>
-            <tr>
-                <td>Asep</td>
-                <td>Safulloh</td>
-                <td>HR Manager</td>
-            </tr>
-            <tr>
-                <td colspan="3" style="text-align: center; background-color: #ff0000; color: #ffff;">Budi (resign)</td>
-            </tr>
-            <tr>
-                <td>Siti</td>
-                <td>Aminah</td>
-                <td>UI/UX Designer</td>
-            </tr>
-            <tr>
-                <td>Rizky</td>
-                <td>Pratama</td>
-                <td rowspan="2">Data Analyst</td>
-            </tr>
-            <tr>
-                <td>Dewi</td>
-                <td>Lestari</td>
-            </tr>
-            <tr>
-                <td>Andi</td>
-                <td>Wijaya</td>
-                <td>Finance Staff</td>
-            </tr>
+          <tr>
+            <td>Asep</td>
+            <td>Safulloh</td>
+            <td>HR Manager</td>
+          </tr>
+          <tr>
+            <td
+              colspan="3"
+              style="
+                text-align: center;
+                background-color: #ff0000;
+                color: #ffff;
+              "
+            >
+              Budi (resign)
+            </td>
+          </tr>
+          <tr>
+            <td>Siti</td>
+            <td>Aminah</td>
+            <td>UI/UX Designer</td>
+          </tr>
+          <tr>
+            <td>Rizky</td>
+            <td>Pratama</td>
+            <td rowspan="2">Data Analyst</td>
+          </tr>
+          <tr>
+            <td>Dewi</td>
+            <td>Lestari</td>
+          </tr>
+          <tr>
+            <td>Andi</td>
+            <td>Wijaya</td>
+            <td>Finance Staff</td>
+          </tr>
         </tbody>
-    </table>
+      </table>
+
+      <div class="list-ayam">
+        <div class="">
+          <p>Ayam Bakar madu</p>
+        </div>
+
+        <p>Ayam Bakar</p>
+        <p>Ayam Goreng</p>
+        <p>Ayam Bumbu Padang</p>
+      </div>
     </div>
 
-
-
-
+    <div class="" style="margin-bottom: 100px">
+      <a href="" class="btn-pesan">Order Now</a>
+    </div>
   </body>
 </html>
