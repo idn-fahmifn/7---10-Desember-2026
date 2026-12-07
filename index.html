@@ -98,29 +98,33 @@
 
     <form action="/halaman/products.html" style="margin-bottom: 100px">
       <div class="">
+        <label for="nama_depan">Kode User</label>
+        <input type="number" name="kode" value="34534543" readonly required id="kode"  />
+      </div>
+      <div class="">
         <label for="nama_depan">Nama Depan</label>
-        <input type="text" name="nama_depan" id="nama_depan" />
+        <input type="text" name="nama_depan" required id="nama_depan" />
       </div>
       <div class="">
         <label for="nama_belakang">Nama Belakang</label>
-        <input type="text" name="nama_belakang" id="nama_belakang" />
+        <input type="text" name="nama_belakang" required id="nama_belakang" />
       </div>
       <div class="">
         <label for="username">Username</label>
-        <input type="text" name="username" id="username" />
+        <input type="text" placeholder="contoh : asep123" name="username" required id="username" />
       </div>
       <div class="">
         <label for="email">Alamat Email</label>
-        <input type="email" name="email" id="email" />
+        <input type="email" name="email" required id="email" />
       </div>
       <div class="">
-        <label for="password">Nama Depan</label>
-        <input type="password" name="password" id="password" />
+        <label for="password">Password</label>
+        <input type="password" name="password" required id="password" />
       </div>
 
       <div class="">
         <label for="jabatan">Jabatan</label>
-        <select name="jabatan" id="jabatan">
+        <select name="jabatan" required id="jabatan">
           <option value="" disabled>pilih jabatan</option>
           <option value="manager">Manager</option>
           <option value="HR">HR</option>
@@ -131,11 +135,11 @@
       <div class="">
         <label for="">Gender</label>
         <div class="">
-          <input type="radio" name="gender" value="Laki Laki" id="laki-laki" />
+          <input type="radio" name="gender" value="Laki Laki" required id="laki-laki" />
           <label for="laki-laki">Laki-Laki</label>
         </div>
         <div class="">
-          <input type="radio" name="gender" value="Perempuan" id="perempuan" />
+          <input type="radio" name="gender" value="Perempuan" required id="perempuan" />
           <label for="perempuan">Perempuan</label>
         </div>
       </div>
@@ -151,10 +155,57 @@
 
       <div class="">
         <label for="desc">Deskripsi</label> <br>
-        <textarea name="deskripsi" id="desc"></textarea>
+        <textarea name="deskripsi" required id="desc"></textarea>
       </div>
 
       <button type="submit">Kirim Data</button>
     </form>
+    <hr>
+
+    <div class="" style="margin-bottom: 200px;">
+
+    <h2>Html Table</h2>
+
+    <table style="border-collapse: collapse; width: 640px;" border="1">
+        <thead>
+            <th>Nama Depan</th>
+            <th>Nama Belakang</th>
+            <th>Dvisi</th>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Asep</td>
+                <td>Safulloh</td>
+                <td>HR Manager</td>
+            </tr>
+            <tr>
+                <td colspan="3" style="text-align: center; background-color: #ff0000; color: #ffff;">Budi (resign)</td>
+            </tr>
+            <tr>
+                <td>Siti</td>
+                <td>Aminah</td>
+                <td>UI/UX Designer</td>
+            </tr>
+            <tr>
+                <td>Rizky</td>
+                <td>Pratama</td>
+                <td rowspan="2">Data Analyst</td>
+            </tr>
+            <tr>
+                <td>Dewi</td>
+                <td>Lestari</td>
+            </tr>
+            <tr>
+                <td>Andi</td>
+                <td>Wijaya</td>
+                <td>Finance Staff</td>
+            </tr>
+        </tbody>
+    </table>
+    </div>
+
+
+
+
   </body>
 </html>
