@@ -202,19 +202,54 @@ h2, h3{
     padding: 20px;
 }
 
-.d-grid .card-grid:nth-child(2){
+.col .card-grid:nth-child(2){
     background-color: #ff0000;
     grid-column: 2/5;
 }
 
-.d-grid .card-grid:nth-child(7){
+.col .card-grid:nth-child(7){
     background-color: #0088cc;
     grid-row: 3/6;
 }
 
-.d-grid .card-grid:nth-child(9){
+.col .card-grid:nth-child(9){
     background-color: #005f2c;
     grid-column: 3/5;
     grid-row: 3/5;
+}
+
+.grid-area{
+    grid-template-rows: 1fr 3fr 1fr;
+    grid-template-areas: 
+    
+    "header header header"
+    "sidebar main main"
+    "footer footer footer"
+
+    ;
+}
+
+.header{
+    background-color: #005f2c;
+    color: #F9F6EE;
+    grid-area: header;
+}
+
+.sidebar{
+    background-color: #0088cc;
+    color: #F9F6EE;
+    grid-area: sidebar;
+}
+
+.main{
+    background-color: #ff00ff;
+    color: #F9F6EE;
+    grid-area: main;
+}
+
+.footer{
+    background-color: #ffa200;
+    color: #F9F6EE;
+    grid-area: footer;
 }
 
