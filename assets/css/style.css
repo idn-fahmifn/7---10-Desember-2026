@@ -1,6 +1,6 @@
 :root{
     --bg-red : #ff0000;
-    --bg-blue : ##0088cc;
+    --bg-blue : #0088cc;
     --bg-light : #F9F6EE;
     --black-doff : #303030;
 }
@@ -34,4 +34,121 @@ h2, h3{
 
 .btn-pesan:hover{
     background-color: #000000;
+}
+
+.area{
+    border: 0.5px solid #363636;
+    width: 300px;
+    height: 200px;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 16px;
+}
+
+.bg-blue-solid{
+    background-color: var(--bg-blue);
+}
+
+.bg-gradient{
+    background: linear-gradient(to right bottom, #005f2c, #F9F6EE);
+}
+
+.bg-image{
+    background: linear-gradient(#34343490), 
+    url('https://thephotohikes.com/wp-content/uploads/2025/10/Northern-Lights-1024x683.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: #ffff;
+}
+
+.bg-image:hover{
+    background-size: 110%;
+    background-position: center;
+}
+
+.content{
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.container{
+    width: 80dvw;
+    min-height: 200px;
+    background-color: var(--bg-light);
+    padding: 20px;
+    margin: 20px;
+}
+
+.card{
+    width: 300px;
+    height: 40px;
+    border: 0.5px solid #34343460;
+    margin: 16px 12px;
+    padding: 20px;
+}
+
+.d-block{
+    background-color: #0088cc40;
+    display: block;
+}
+
+.d-inline{
+    background-color: #0088cc40;
+    display: inline;
+}
+
+.d-inline-block{
+    display: inline-block;
+}
+
+.simple-navbar{
+    width: 100%;
+    background-color: var(--bg-blue);
+}
+
+.simple-navbar li{
+    display: inline-block;
+    padding: 12px;
+}
+
+.simple-navbar a{
+    color: #ffff;
+    text-decoration: none;
+}
+
+.relative{
+    position: relative;
+    box-shadow: 0 4px 12px #00000045;
+}
+
+.p-relative .card{
+    background-color: #005f2c;
+    color: #ffff;
+}
+
+.card-relative{
+    width: 200px;
+    height: auto;
+    border-radius: 16px;
+    padding: 5px;
+    position: relative;
+}
+
+.card-relative img{
+    border-radius: 8px;
+}
+
+.btn-checkout{
+    background-color: var(--bg-red);
+    color: #F9F6EE;
+    padding: 8px;
+    font-size: 0.7rem;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.promo{
+    position: absolute;
+    left: 0;
+    top: 5px;
 }
