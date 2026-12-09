@@ -1,255 +1,292 @@
-:root{
-    --bg-red : #ff0000;
-    --bg-blue : #0088cc;
-    --bg-light : #F9F6EE;
-    --black-doff : #303030;
+:root {
+  --bg-red: #ff0000;
+  --bg-blue: #0088cc;
+  --bg-light: #f9f6ee;
+  --black-doff: #303030;
 }
 
-*{
-    margin: 0;
-    padding: 0;
+* {
+  margin: 0;
+  padding: 0;
 }
 
-form{
-    background-color: var(--bg-light);
-    padding: 10px;
-    border: 0.5px solid var(--black-doff);
+form {
+  background-color: var(--bg-light);
+  padding: 10px;
+  border: 0.5px solid var(--black-doff);
 }
 
-h2, h3{
-    font-size: 1.2rem;
+h2,
+h3 {
+  font-size: 1.2rem;
 }
 
-.list-ayam p{
-    color: #005f2c;
+.list-ayam p {
+  color: #005f2c;
 }
 
-.btn-pesan{
-    background-color: #005f2c;
-    color: #F9F6EE;
-    margin: 20px;
-    padding: 12px;
-    transition: 1.3s;
+.btn-pesan {
+  background-color: #005f2c;
+  color: #f9f6ee;
+  margin: 20px;
+  padding: 12px;
+  transition: 1.3s;
 }
 
-.btn-pesan:hover{
-    background-color: #000000;
+.btn-pesan:hover {
+  background-color: #000000;
 }
 
-.area{
-    border: 0.5px solid #363636;
-    width: 300px;
-    height: 200px;
-    margin: 20px;
-    padding: 20px;
-    border-radius: 16px;
+.area {
+  border: 0.5px solid #363636;
+  width: 300px;
+  height: 200px;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 16px;
 }
 
-.bg-blue-solid{
-    background-color: var(--bg-blue);
+.bg-blue-solid {
+  background-color: var(--bg-blue);
 }
 
-.bg-gradient{
-    background: linear-gradient(to right bottom, #005f2c, #F9F6EE);
+.bg-gradient {
+  background: linear-gradient(to right bottom, #005f2c, #f9f6ee);
 }
 
-.bg-image{
-    background: linear-gradient(#34343490), 
-    url('https://thephotohikes.com/wp-content/uploads/2025/10/Northern-Lights-1024x683.jpg');
-    background-size: cover;
-    background-repeat: no-repeat;
-    color: #ffff;
+.bg-image {
+  background:
+    linear-gradient(#34343490),
+    url("https://thephotohikes.com/wp-content/uploads/2025/10/Northern-Lights-1024x683.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: #ffff;
 }
 
-.bg-image:hover{
-    background-size: 110%;
-    background-position: center;
+.bg-image:hover {
+  background-size: 110%;
+  background-position: center;
 }
 
-.content{
-    padding: 20px;
-    border-radius: 8px;
+.content {
+  padding: 20px;
+  border-radius: 8px;
 }
 
-.container{
-    width: 80dvw;
-    min-height: 200px;
-    background-color: var(--bg-light);
-    padding: 20px;
-    margin: 20px;
+.container {
+  width: 80dvw;
+  min-height: 200px;
+  background-color: var(--bg-light);
+  padding: 20px;
+  margin: 20px;
 }
 
-.card{
-    width: 300px;
-    height: 40px;
-    border: 0.5px solid #34343460;
-    margin: 16px 12px;
-    padding: 20px;
+.card {
+  width: 300px;
+  height: 40px;
+  border: 0.5px solid #34343460;
+  margin: 16px 12px;
+  padding: 20px;
 }
 
-.d-block{
-    background-color: #0088cc40;
-    display: block;
+.d-block {
+  background-color: #0088cc40;
+  display: block;
 }
 
-.d-inline{
-    background-color: #0088cc40;
-    display: inline;
+.d-inline {
+  background-color: #0088cc40;
+  display: inline;
 }
 
-.d-inline-block{
-    display: inline-block;
+.d-inline-block {
+  display: inline-block;
 }
 
-.simple-navbar{
-    width: 100%;
-    background-color: var(--bg-blue);
-    position: sticky;
-    top: 0;
-    bottom: 0;
+.simple-navbar {
+  width: 100%;
+  background-color: var(--bg-blue);
+  position: sticky;
+  top: 0;
+  bottom: 0;
 }
 
-.simple-navbar li{
-    display: inline-block;
-    padding: 12px;
+.simple-navbar li {
+  display: inline-block;
+  padding: 12px;
 }
 
-.simple-navbar a{
-    color: #ffff;
-    text-decoration: none;
+.simple-navbar a {
+  color: #ffff;
+  text-decoration: none;
 }
 
-.relative{
-    position: relative;
-    box-shadow: 0 4px 12px #00000045;
+.relative {
+  position: relative;
+  box-shadow: 0 4px 12px #00000045;
 }
 
-.p-relative .card{
-    background-color: #005f2c;
-    color: #ffff;
+.p-relative .card {
+  background-color: #005f2c;
+  color: #ffff;
 }
 
-.card-relative{
-    width: 200px;
-    height: auto;
-    border-radius: 16px;
-    padding: 5px;
-    position: relative;
+.card-relative {
+  width: 200px;
+  height: auto;
+  border-radius: 16px;
+  padding: 5px;
+  position: relative;
 }
 
-.card-relative img{
-    border-radius: 8px;
+.card-relative img {
+  border-radius: 8px;
 }
 
-.btn-checkout{
-    background-color: var(--bg-red);
-    color: #F9F6EE;
-    padding: 8px;
-    font-size: 0.7rem;
-    font-weight: 500;
-    text-decoration: none;
+.btn-checkout {
+  background-color: var(--bg-red);
+  color: #f9f6ee;
+  padding: 8px;
+  font-size: 0.7rem;
+  font-weight: 500;
+  text-decoration: none;
 }
 
-.promo{
-    position: absolute;
-    left: 0;
-    top: 5px;
+.promo {
+  position: absolute;
+  left: 0;
+  top: 5px;
 }
 
-.contact{
-    padding: 8px 20px;
-    background-color: #005f2c;
-    color: #ffff;
-    text-decoration: none;
-    border-radius: 24px;
-    position: fixed;
-    right: 20px;
-    bottom: 20px;
+.contact {
+  padding: 8px 20px;
+  background-color: #005f2c;
+  color: #ffff;
+  text-decoration: none;
+  border-radius: 24px;
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
 }
 
-.d-flex{
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
+.d-flex {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
 }
 
-.justify{
-    justify-content: center;
+.justify {
+  justify-content: center;
 }
 
-
-.card-flex{
-    height: 40px;
-    border: 0.5px solid #34343460;
-    padding: 20px;
-    flex-basis: 240px;
-    flex-grow: 1;
-    flex-shrink: 1;
+.card-flex {
+  height: 40px;
+  border: 0.5px solid #34343460;
+  padding: 20px;
+  flex-basis: 240px;
+  flex-grow: 1;
+  flex-shrink: 1;
 }
 
-.d-grid{
-    display: grid;
-    gap: 8px;
+.d-grid {
+  display: grid;
+  gap: 8px;
 }
 
-.grid-col-4{
-    grid-template-columns: repeat(4, 1fr);
+.grid-col-4 {
+  grid-template-columns: repeat(4, 1fr);
 }
 
-.card-grid{
-
-    border: 0.5px solid #34343460;
-    padding: 20px;
+.card-grid {
+  border: 0.5px solid #34343460;
+  padding: 20px;
 }
 
-.col .card-grid:nth-child(2){
-    background-color: #ff0000;
-    grid-column: 2/5;
+.col .card-grid:nth-child(2) {
+  background-color: #ff0000;
+  grid-column: 2/5;
 }
 
-.col .card-grid:nth-child(7){
-    background-color: #0088cc;
-    grid-row: 3/6;
+.col .card-grid:nth-child(7) {
+  background-color: #0088cc;
+  grid-row: 3/6;
 }
 
-.col .card-grid:nth-child(9){
-    background-color: #005f2c;
-    grid-column: 3/5;
-    grid-row: 3/5;
+.col .card-grid:nth-child(9) {
+  background-color: #005f2c;
+  grid-column: 3/5;
+  grid-row: 3/5;
 }
 
-.grid-area{
-    grid-template-rows: 1fr 3fr 1fr;
-    grid-template-areas: 
-    
+.grid-area {
+  grid-template-rows: 1fr 3fr 1fr;
+  grid-template-areas:
     "header header header"
     "sidebar main main"
-    "footer footer footer"
-
-    ;
+    "footer footer footer";
 }
 
-.header{
-    background-color: #005f2c;
-    color: #F9F6EE;
-    grid-area: header;
+.header {
+  background-color: #005f2c;
+  color: #f9f6ee;
+  grid-area: header;
 }
 
-.sidebar{
+.sidebar {
+  background-color: #0088cc;
+  color: #f9f6ee;
+  grid-area: sidebar;
+}
+
+.main {
+  background-color: #ff00ff;
+  color: #f9f6ee;
+  grid-area: main;
+}
+
+.footer {
+  background-color: #ffa200;
+  color: #f9f6ee;
+  grid-area: footer;
+}
+
+.product {
+  display: flex;
+}
+
+/* Media Tablet *768px */
+
+@media (max-width: 768px) {
+  .container {
+    width: 90dvw;
+    box-sizing: border-box;
+  }
+
+  .card {
+    width: 80%;
+  }
+
+  .product {
+    flex-direction: column;
+  }
+
+  .grid-col-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .col .card-grid:nth-child(2) {
+    background-color: #ff0000;
+    grid-column: auto;
+  }
+
+  .col .card-grid:nth-child(7) {
     background-color: #0088cc;
-    color: #F9F6EE;
-    grid-area: sidebar;
-}
+    grid-row: auto;
+  }
 
-.main{
-    background-color: #ff00ff;
-    color: #F9F6EE;
-    grid-area: main;
+  .col .card-grid:nth-child(9) {
+    background-color: #005f2c;
+    grid-column: auto;
+    grid-row: auto;
+  }
 }
-
-.footer{
-    background-color: #ffa200;
-    color: #F9F6EE;
-    grid-area: footer;
-}
-
