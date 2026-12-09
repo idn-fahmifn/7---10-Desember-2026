@@ -255,6 +255,10 @@ h3 {
   display: flex;
 }
 
+.burger-button{
+    display: none;
+}
+
 /* Media Tablet *768px */
 
 @media (max-width: 768px) {
@@ -326,6 +330,14 @@ h3 {
 
   .card-relative img:first-child{
     width: 100%;
+  }
+
+  .simple-navbar ul{
+    display: none;
+  }
+
+  .burger-button{
+    display: block;
   }
 
 }
