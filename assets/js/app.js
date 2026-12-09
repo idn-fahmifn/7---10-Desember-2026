@@ -1,48 +1,173 @@
-let helloJs = "Hallo saya sedang belajar JavaScript" 
-helloJs = "Saat ini saya sedang Belajar JS"
+let helloJs = "Hallo saya sedang belajar JavaScript";
+helloJs = "Saat ini saya sedang Belajar JS";
 
-const belajar = 'Ini variable konstan'
+const belajar = "Ini variable konstan";
 
-
-let nama = "Fahmi"
-let jurusan = "Teknik Informatika"
-let hello = "Hallo nama saya " + nama + 
-" Saya dari Jurusan " + jurusan
+let nama = "Fahmi";
+let jurusan = "Teknik Informatika";
+let hello = "Hallo nama saya " + nama + " Saya dari Jurusan " + jurusan;
 hello = `Hallo nama saya ${nama} 
-Saya dari jurusan ${jurusan}`
+Saya dari jurusan ${jurusan}`;
 
-console.log(helloJs)
-console.log(belajar)
-console.log(hello)
+console.log(helloJs);
+console.log(belajar);
+console.log(hello);
 
-let angka = "10"
-let angka2 = 30.5
-console.log(angka * angka2)
-console.log(typeof(angka))
+let angka = "10";
+let angka2 = 30.5;
+console.log(angka * angka2);
+console.log(typeof angka);
 
-let makan = true
-let nikah = false
-console.log(makan)
-console.log(nikah)
+let makan = true;
+let nikah = false;
+console.log(makan);
+console.log(nikah);
 
-let buah = ["anggur", "apel", "nanas", "Alpukat"]
-console.log(buah)
-console.log(buah[2])
-
+let buah = ["anggur", "apel", "nanas", "Alpukat"];
+console.log(buah);
+console.log(buah[2]);
 
 let mahasiswa = {
-    "nama" : "Asep saefulloh",
-    "jurusan" : "Teknik Informatika",
-    "ipk" : 3.76,
-    "hobby" : ["berenang", "futsal"],
-    "info" : {
-        "domisili" : "Jakarta", 
-        "asal" : "Kabupaten Bogor"
-    }
+  nama: "Asep saefulloh",
+  jurusan: "Teknik Informatika",
+  ipk: 3.76,
+  hobby: ["berenang", "futsal"],
+  info: {
+    domisili: "Jakarta",
+    asal: "Kabupaten Bogor",
+  },
+};
+
+console.log(mahasiswa);
+console.log("Nama saya adalah : " + mahasiswa.nama);
+console.log("saya berasal dari : " + mahasiswa.info.asal);
+console.log("Jurusan saya adalah : " + mahasiswa["jurusan"]);
+
+let libur = false;
+let kerja = true;
+let gajian = false;
+let hiling = true;
+
+// or / and
+/**
+ * OR ||
+ * T + T = T
+ * F + F = F
+ * T + F = T
+ *
+ * AND &&
+ * T + T = T
+ * T + F = F
+ * F + F = F
+ *
+ */
+
+console.log(libur || hiling); // true
+console.log(libur && hiling); // false
+
+let bilangan1 = 10;
+let bilangan2 = "10";
+let bilangan3 = 50;
+
+console.log(bilangan1 == bilangan2); //true
+console.log(bilangan1 > bilangan2); //false
+console.log(bilangan1 === bilangan2); //false
+console.log(bilangan1 >= bilangan2); //true
+console.log(bilangan1 != bilangan2); //false
+console.log(bilangan1 !== bilangan2); //true
+
+// menentukan predikat nilai
+let nilai = 40;
+
+// kondisi jika nilai bukan ngka
+
+if (nilai === null || isNaN(nilai)) {
+  console.log("input kamu salah");
+} else {
+  if (nilai < 0 || nilai > 100) {
+    console.log("Masukan Nilai antara 1 - 100");
+  } else if (nilai >= 85) {
+    console.log("Nilai kamu baik sekali");
+  } else if (nilai > 75) {
+    console.log("Nilai kamu baik");
+  } else if (nilai > 65) {
+    console.log("Predikat kamu Cukup");
+  } else {
+    console.log("Kamu harus remedial");
+  }
 }
 
-console.log(mahasiswa)
-console.log("Nama saya adalah : " + mahasiswa.nama)
-console.log("saya berasal dari : " + mahasiswa.info.asal)
-console.log("Jurusan saya adalah : " + mahasiswa['jurusan'])
+// gimana caranya agar : jika nilai > 100 dan nilai < 0 == Pesan Error
+
+let hari = "senin";
+switch (hari.toLowerCase()) {
+  case "senin":
+    console.log("Task hari ini adalah meeting pekanan");
+    break;
+
+  case "selasa":
+    console.log("Task hari ini tim front end");
+    break;
+
+  case "rabu":
+    console.log("Task hari ini adalah tim backend");
+    break;
+
+  case "kamis":
+    console.log("Task hari ini adalah evaluasi");
+    break;
+
+  case "jumat":
+    console.log("Work From Home");
+    break;
+
+  case "sabtu":
+  case "minggu":
+    console.log("Hari Libur");
+    break;
+
+  default:
+    console.log("Silakan masukan kembali input hari anda");
+    break;
+}
+
+// for loop
+
+for(let i = 0; i < 10; i++){
+    console.log("Saya sedang mengulang " + i)
+}
+
+for(let i = 10; i >= 0; i--){
+    console.log("Perhitungan mundur.. " + i)
+}
+
+let mobil = ['pajero', 'byd', 'xenia', 'avanza', 'yaris', 'fortuner', 'ertiga']
+for(let i = 0; i < mobil.length; i++){
+    console.log("Data mobil ke.. " + i + " " + mobil[i])
+}
+
+
+for(let i = 0; i < 10; i++){
+
+    // break = berhenti.
+    // contunue = melewati.
+
+    if(i == 5){
+        break
+    }
+
+    console.log("Saya sedang mengulang " + i)
+}
+
+// while loop
+
+let inputPassword = prompt("Masukan password anda : ")
+const currentPassword = "belajarjs"
+
+while (currentPassword != inputPassword) {
+    alert("🚨 Password Salah!")
+    inputPassword = prompt("Masukan password anda : ")
+}
+
+alert(" ✅ Password benar!")
 
