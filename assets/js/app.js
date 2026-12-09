@@ -133,41 +133,58 @@ switch (hari.toLowerCase()) {
 
 // for loop
 
-for(let i = 0; i < 10; i++){
-    console.log("Saya sedang mengulang " + i)
+for (let i = 0; i < 10; i++) {
+  console.log("Saya sedang mengulang " + i);
 }
 
-for(let i = 10; i >= 0; i--){
-    console.log("Perhitungan mundur.. " + i)
+for (let i = 10; i >= 0; i--) {
+  console.log("Perhitungan mundur.. " + i);
 }
 
-let mobil = ['pajero', 'byd', 'xenia', 'avanza', 'yaris', 'fortuner', 'ertiga']
-for(let i = 0; i < mobil.length; i++){
-    console.log("Data mobil ke.. " + i + " " + mobil[i])
+let mobil = ["pajero", "byd", "xenia", "avanza", "yaris", "fortuner", "ertiga"];
+for (let i = 0; i < mobil.length; i++) {
+  console.log("Data mobil ke.. " + i + " " + mobil[i]);
 }
 
+for (let i = 0; i < 10; i++) {
+  // break = berhenti.
+  // contunue = melewati.
 
-for(let i = 0; i < 10; i++){
+  if (i == 5) {
+    break;
+  }
 
-    // break = berhenti.
-    // contunue = melewati.
-
-    if(i == 5){
-        break
-    }
-
-    console.log("Saya sedang mengulang " + i)
+  console.log("Saya sedang mengulang " + i);
 }
 
-// while loop
+function login() {
+  // while loop
 
-let inputPassword = prompt("Masukan password anda : ")
-const currentPassword = "belajarjs"
+  let inputPassword = prompt("Masukan password anda : ");
+  const currentPassword = "belajarjs";
 
-while (currentPassword != inputPassword) {
-    alert("🚨 Password Salah!")
-    inputPassword = prompt("Masukan password anda : ")
+  while (currentPassword != inputPassword) {
+    alert("🚨 Password Salah!");
+    inputPassword = prompt("Masukan password anda : ");
+  }
+
+  alert(" ✅ Password benar!");
 }
 
-alert(" ✅ Password benar!")
+let sapa = (name) => {
+  let nama = `Selamat datang, ${name}`
+  return nama
+};
 
+// menghitung kelilig persegin panjang
+// let panjang = Number(prompt("masukan panjang"));
+// let lebar = Number(prompt("masukan lebar"));
+
+function persegiPanjang(p, l) {
+    // rumus keliling 
+    let keliling = 2 * (p + l)
+    return keliling
+}
+
+console.log(persegiPanjang(20, 10))
+console.log(sapa("asep"))
