@@ -172,8 +172,8 @@ function login() {
 }
 
 let sapa = (name) => {
-  let nama = `Selamat datang, ${name}`
-  return nama
+  let nama = `Selamat datang, ${name}`;
+  return nama;
 };
 
 // menghitung kelilig persegin panjang
@@ -181,10 +181,64 @@ let sapa = (name) => {
 // let lebar = Number(prompt("masukan lebar"));
 
 function persegiPanjang(p, l) {
-    // rumus keliling 
-    let keliling = 2 * (p + l)
-    return keliling
+  // rumus keliling
+  let keliling = 2 * (p + l);
+  return keliling;
 }
 
-console.log(persegiPanjang(20, 10))
-console.log(sapa("asep"))
+console.log(persegiPanjang(20, 10));
+console.log(sapa("asep"));
+
+// tambah :
+function jumlah(a, b) {
+  let hasil = a + b;
+  return hasil;
+}
+
+function kurang(a, b) {
+  let hasil = a - b;
+  return hasil;
+}
+
+function kali(a, b) {
+  let hasil = a * b;
+  return hasil;
+}
+
+function bagi(a, b) {
+  let hasil = a / b;
+  return hasil;
+}
+
+function kalkulator() {
+  let bilanganA = Number(prompt("Masukan angka pertama : "));
+  let bilanganB = Number(prompt("Masukan angka kedua : "));
+  let operator = prompt("masukan operator (+, -, /, *)");
+  let result;
+
+  switch (operator) {
+    case "+":
+      result = jumlah(bilanganA, bilanganB);
+      alert(`Hasil dari ${bilanganA} ${operator} ${bilanganB} Adalah ${result} `);
+      break;
+
+    case "-":
+      result = kurang(bilanganA, bilanganB);
+      alert(`Hasil dari ${bilanganA} ${operator} ${bilanganB} Adalah ${result} `);
+      break;
+
+    case "/":
+      result = bagi(bilanganA, bilanganB);
+      alert(`Hasil dari ${bilanganA} ${operator} ${bilanganB} Adalah ${result} `);
+      break;
+
+    case "*":
+      result = kali(bilanganA, bilanganB);
+      alert(`Hasil dari ${bilanganA} ${operator} ${bilanganB} Adalah ${result} `);
+      break;
+
+    default:
+        alert("Operator tidak diketahui")
+      break;
+  }
+}
