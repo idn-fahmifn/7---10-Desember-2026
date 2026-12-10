@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>IDN Cafe</title>
 
-    
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -13,8 +12,8 @@
       rel="stylesheet"
     />
 
-    <link rel="stylesheet" href="assets/css/resto/style.css">
-
+    <link rel="stylesheet" href="assets/css/resto/style.css" />
+    <script src="https://unpkg.com/feather-icons"></script>
   </head>
   <body>
     <!-- area navbar -->
@@ -23,7 +22,7 @@
       <div class="navbar-nav">
         <div class="logo">
           <img
-            src="https://www.idn.id/wp-content/uploads/2023/02/Logo-ID-Networkers-Merah-Bawah-750x1024.png"
+            src="https://learn.idn.id/icon.png?58a5a865d49855ab"
             alt="Main Logo"
           />
           <p>IDN Cafe and Resto</p>
@@ -34,11 +33,31 @@
             <li class="nav-item"><a href="">Tentang Resto</a></li>
             <li class="nav-item"><a href="">Menu</a></li>
             <li class="nav-item"><a href="">Galeri</a></li>
-            <li class="nav-item"><a href="">Reservasi</a></li>
+            <li class="nav-item"><a href="">Hubungi</a></li>
           </ul>
-          <a href="" class="booking">Booking Sekarang</a>
+          <<a href="" class="booking"> <i data-feather="check-square"></i> Reservasi</a>
         </nav>
       </div>
     </section>
+
+    <!-- hero -->
+    <section id="hero">
+      <div class="area-title">
+        <h1 class="title">IDN Caffe & Resto</h1>
+        <p class="tagline">
+          Dari hidangan hangat hingga minuman segar,<br />
+          semua siap diantar langsung ke mejamu. Tanpa antre, tanpa ribet.
+        </p>
+
+        <div class="area-cta">
+          <a href=""> <i data-feather="check-square"></i> Reservasi</a>
+          <a href=""> <i data-feather="align-center"></i>Lihat Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      feather.replace();
+    </script>
   </body>
 </html>

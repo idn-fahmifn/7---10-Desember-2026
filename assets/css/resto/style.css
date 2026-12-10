@@ -14,10 +14,13 @@
 
 #navbar{
     width: 100%;
-    background-color: aqua;
+    box-shadow: 0 2px 8px #00000014;
+    height: 80px;
+    padding: 10px;
 }
 
 .navbar-nav{
+    height: 100%;
     width: 80%;
     display: flex;
     justify-content: space-between;
@@ -34,6 +37,12 @@
     width: 50px;
 }
 
+.logo p {
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: var(--main-color);
+}
+
 nav{
     display: flex;
     align-items: center;
@@ -42,10 +51,58 @@ nav{
 
 a{
     text-decoration: none;
+    color: var(--black-doff);
+}
+
+.booking{
+    background-color: var(--main-color);
+    padding: 8px 16px;
+    color: var(--light-bg);
+    border-radius: 8px;
+    display: flex;
+    gap: 10px;
 }
 
 nav ul{
     display: flex;
     justify-content: center;
     gap: 20px;
+}
+
+.area-title{
+    height: 80dvh;
+    background: url("https://img.magnific.com/free-photo/japanese-traditional-salad-with-pieces-medium-rare-grilled-ahi-tuna-sesame-with-fresh-vegetable-salad-plate_2829-18366.jpg?semt=ais_hybrid&w=740&q=80");
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+.title{
+    color: var(--main-color);
+}
+
+.area-cta{
+    height: 80px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.area-cta a{
+    border: solid 0.8px var(--main-color);
+    padding: 8px 16px;
+    color: var(--main-color);
+    border-radius: 8px;
+    display: flex;
+    gap: 10px;
+}
+
+.area-cta a:nth-child(2){
+    background-color: var(--main-color);
+    padding: 8px 16px;
+    color: var(--light-bg);
+    border-radius: 8px;
 }
