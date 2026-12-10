@@ -17,6 +17,9 @@
     box-shadow: 0 2px 8px #00000014;
     height: 80px;
     padding: 10px;
+    background-color: var(--light-bg);
+    position: fixed;
+    top: 0;
 }
 
 .navbar-nav{
@@ -105,4 +108,39 @@ nav ul{
     padding: 8px 16px;
     color: var(--light-bg);
     border-radius: 8px;
+}
+
+#about{
+    background-color: var(--light-bg);
+    width: 100%;
+    height: 80dvh;
+}
+
+.d-grid{
+    height: 100%;
+    display: grid;
+}
+
+.grid-col-3{
+    width: 80%;
+    grid-template-columns: 1.5fr 1.5fr 1fr;
+    gap: 24px;
+    margin: auto;
+}
+
+.area-grid{
+    padding: 10px;
+}
+
+.d-grid .area-grid:nth-child(1){
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.d-grid .area-grid:nth-child(2){
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 24px;
 }
