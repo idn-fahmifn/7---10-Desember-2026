@@ -1,0 +1,51 @@
+:root{
+    --main-color : #a40e0e;
+    --light-bg : #f9f6ee;
+    --black-doff : #363636;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+#navbar{
+    width: 100%;
+    background-color: aqua;
+}
+
+.navbar-nav{
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo img{
+    width: 50px;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+a{
+    text-decoration: none;
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
