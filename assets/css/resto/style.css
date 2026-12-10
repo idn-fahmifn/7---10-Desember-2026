@@ -138,9 +138,20 @@ nav ul{
     align-items: center;
 }
 
-.d-grid .area-grid:nth-child(2){
+.d-grid .area-grid:nth-child(2), .d-grid .area-grid:nth-child(3){
     display: flex;
     justify-content: center;
     flex-direction: column;
     gap: 24px;
+}
+
+.card{
+    border: 0.4px solid #36363660;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+.card p{
+    display: flex;
+    gap: 16px;
 }
