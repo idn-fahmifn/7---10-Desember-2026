@@ -100,24 +100,57 @@
     </section>
 
     <section id="menu">
-      <div class="d-grid grid-col-4">
-        <div class="card">
-          <div class="area-gambar">
-            <img src="" alt="" />
-          </div>
-          <div class="area-desc">
-            <h3>Nama Makanan</h3>
-            <p>IDR. 300.000</p>
-            <p class="text-small">
-                Lorem ipsum dolor, sit amet consectetur adipisicing elit. In, vel!
-            </p>
-          </div>
-          <div class="area-cta">
-            <a href=""> <i data-feather="align-center"></i>Tambah Pesanan</a>
-          </div>
-        </div>
-      </div>
+      <div class="d-grid grid-col-4" id="listMenu"></div>
     </section>
+
+    <footer id="footer">
+        Made with 🤍 IDN Training - 2026
+    </footer>
+
+    <script>
+      const listMenu = document.getElementById("listMenu");
+      listMenu.innerHTML = "";
+
+      async function getData() {
+        try {
+          // memanggil data menggunakan fetch API
+
+          const api =
+            "https://6b1a280c9db001fe3a88f1bd.mockapi.io/api/v1/foods";
+          const res = await fetch(api);
+          const data = await res.json();
+
+          data.forEach((menu) => {
+            listMenu.innerHTML += `
+            
+                <div class="card card-food">
+                <div class="area-gambar">
+                    <img
+                    src="${menu.image}"
+                    alt="gambar product"
+                    />
+                </div>
+                <div class="area-desc">
+                    <h3>Nama Makanan</h3>
+                    <p>IDR. 300.000</p>
+                    <p class="text-small">
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. In, vel!
+                    </p>
+                </div>
+                <div class="area-cta">
+                    <a href=""> <i data-feather="align-center"></i>Tambah Pesanan</a>
+                </div>
+                </div>
+
+            `;
+          });
+        } catch (error) {
+          console.log("ERROR", error);
+        }
+      }
+
+      getData();
+    </script>
 
     <script>
       feather.replace();
