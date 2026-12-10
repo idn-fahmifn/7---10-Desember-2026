@@ -219,26 +219,96 @@ function kalkulator() {
   switch (operator) {
     case "+":
       result = jumlah(bilanganA, bilanganB);
-      alert(`Hasil dari ${bilanganA} ${operator} ${bilanganB} Adalah ${result} `);
+      alert(
+        `Hasil dari ${bilanganA} ${operator} ${bilanganB} Adalah ${result} `,
+      );
       break;
 
     case "-":
       result = kurang(bilanganA, bilanganB);
-      alert(`Hasil dari ${bilanganA} ${operator} ${bilanganB} Adalah ${result} `);
+      alert(
+        `Hasil dari ${bilanganA} ${operator} ${bilanganB} Adalah ${result} `,
+      );
       break;
 
     case "/":
       result = bagi(bilanganA, bilanganB);
-      alert(`Hasil dari ${bilanganA} ${operator} ${bilanganB} Adalah ${result} `);
+      alert(
+        `Hasil dari ${bilanganA} ${operator} ${bilanganB} Adalah ${result} `,
+      );
       break;
 
     case "*":
       result = kali(bilanganA, bilanganB);
-      alert(`Hasil dari ${bilanganA} ${operator} ${bilanganB} Adalah ${result} `);
+      alert(
+        `Hasil dari ${bilanganA} ${operator} ${bilanganB} Adalah ${result} `,
+      );
       break;
 
     default:
-        alert("Operator tidak diketahui")
+      alert("Operator tidak diketahui");
       break;
   }
 }
+
+const judul = document.getElementById("title");
+judul.textContent = "Judul ini sudah diubah";
+judul.style.color = "#0088cc";
+
+const tagline = document.querySelector(".tagline");
+tagline.textContent = "Tagline diambil dari JS";
+tagline.classList.add("text-red", "bg-blue");
+tagline.classList.remove("uppercase");
+tagline.innerHTML = `<span>ini adalah elemen baru</span>`;
+
+const counter = document.querySelector(".counter");
+counter.classList.add("text-large", "text-center");
+let score = 0;
+
+const tambah = document.getElementById("tambah");
+const min = document.getElementById("kurang");
+
+if (score === 0) {
+  min.disabled = true;
+}
+
+tambah.addEventListener("click", () => {
+  score += 1;
+  counter.textContent = score;
+  min.disabled = false;
+});
+
+min.addEventListener("click", () => {
+  score -= 1;
+  counter.textContent = score;
+
+  if (score === 0) {
+    min.disabled = true;
+  }
+});
+
+// gimana agar gabisa minus? sudah 0 maka button mati.
+
+console.log(judul);
+console.log(tagline);
+
+
+// Mengambil data dari API
+
+async function getData() {
+  try {
+    // memanggil data menggunakan fetch API
+
+    const api = "https://6b1a280c9db001fe3a88f1bd.mockapi.io/api/v1/foods"
+    const res = await fetch(api)
+    const data = await res.json()
+
+    console.log(data)
+
+
+  } catch (error) {
+    console.log("ERROR", error)
+  }
+}
+
+getData()

@@ -21,6 +21,35 @@ h3 {
   font-size: 1.2rem;
 }
 
+.text-red{
+  color: var(--bg-red);
+}
+
+.text-large{
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.text-center{
+  text-align: center;
+}
+
+#tambah, #kurang{
+  padding: 8px 20px;
+  border-radius: 4px;
+  border: 0.5px #363636 solid;
+  color: #ffff;
+}
+
+
+#tambah {
+  background-color: #005f2c;
+}
+
+#kurang {
+  background-color: var(--bg-red);
+}
+
 .list-ayam p {
   color: #005f2c;
 }
